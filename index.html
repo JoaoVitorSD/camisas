@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Imports Store - Catálogo Digital</title>
+    <meta name="description" content="Aqui você encontra as melhores opções de camisas nacionais e europeias. Catálogo digital com os melhores produtos importados.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-pattern {
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.1) 0%, transparent 50%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .animate-slide-in {
+            animation: slideIn 0.8s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            50% {
+                box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+            }
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.3), transparent);
+            height: 1px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-image {
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.1);
+        }
+        
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .instagram-gradient {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">MS</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">MS Imports Store</h1>
+                        <p class="text-xs text-gray-500">Catálogo Digital</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#inicio" class="text-gray-700 hover:text-purple-600 transition">Início</a>
+                    <a href="#produtos" class="text-gray-700 hover:text-purple-600 transition">Produtos</a>
+                    <a href="#sobre" class="text-gray-700 hover:text-purple-600 transition">Sobre</a>
+                    <a href="#contato" class="text-gray-700 hover:text-purple-600 transition">Contato</a>
+                </div>
+                <a href="https://wa.me/38999327010" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-full font-semibold transition transform hover:scale-105">
+                    <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-pattern pt-32 pb-20 md:pt-40 md:pb-32 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-in">
+                    <div class="inline-block mb-4">
+                        <span class="bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold">
+                            🎯 Catálogo Digital Premium
+                        </span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+                        As Melhores
+                        <span class="gradient-text">Camisas</span>
+                        <br>Nacionais e Europeias
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Descubra nossa seleção exclusiva de camisas importadas. 
+                        Qualidade premium, estilo único e os melhores preços do mercado.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#produtos" class="gradient-bg text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition transform hover:scale-105 text-center">
+                            Ver Catálogo
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="https://wa.me/38999327010" target="_blank" class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition transform hover:scale-105 border-2 border-purple-600 text-center">
+                            <i class="fab fa-whatsapp mr-2"></i>Fale Conosco
+                        </a>
+                    </div>
+                    <div class="mt-10 flex items-center space-x-8">
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">100%</div>
+                            <div class="text-sm text-gray-600">Original</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">+500</div>
+                            <div class="text-sm text-gray-600">Produtos</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold gradient-text">24/7</div>
+                            <div class="text-sm text-gray-600">Atendimento</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative animate-float">
+                    <div class="relative z-10">
+                        <div class="gradient-bg rounded-3xl p-8 shadow-2xl">
+                            <div class="bg-white rounded-2xl p-6">
+                                <div class="aspect-square bg-gradient-to-br from-purple-100 to-pink-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-tshirt text-9xl text-purple-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -top-10 -right-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-float"></div>
+                    <div class="absolute -bottom-10 -left-10 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-float" style="animation-delay: 2s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-2xl hover:bg-gray-50 transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shipping-fast text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Entrega Rápida</h3>
+                    <p class="text-gray-600">Receba seus produtos com agilidade e segurança em todo o Brasil.</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl hover:bg-gray-50 transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Produtos Originais</h3>
+                    <p class="text-gray-600">Garantia de autenticidade em todos os nossos produtos importados.</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl hover:bg-gray-50 transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-headset text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Suporte Premium</h3>
+                    <p class="text-gray-600">Atendimento especializado para tirar todas as suas dúvidas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Nossos <span class="gradient-text">Produtos</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Explore nossa coleção exclusiva de camisas nacionais e europeias. 
+                    Qualidade e estilo em cada peça.
+                </p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="product-card card-hover relative">
+                    <div class="badge">Novo</div>
+                    <div class="overflow-hidden">
+                        <div class="product-image bg-gradient-to-br from-blue-100 to-purple-100 h-64 flex items-center justify-center">
+                            <i class="fas fa-tshirt text-6xl text-purple-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Camisa Europeia Premium</h3>
+                        <p class="text-gray-600 text-sm mb-4">Alta qualidade, tecido importado</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold gradient-text">R$ 199,90</span>
+                            <a href="https://wa.me/38999327010?text=Olá! Gostaria de saber mais sobre a Camisa Europeia Premium" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card card-hover relative">
+                    <div class="badge">Popular</div>
+                    <div class="overflow-hidden">
+                        <div class="product-image bg-gradient-to-br from-pink-100 to-red-100 h-64 flex items-center justify-center">
+                            <i class="fas fa-tshirt text-6xl text-pink-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Camisa Nacional Esportiva</h3>
+                        <p class="text-gray-600 text-sm mb-4">Conforto e estilo brasileiro</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold gradient-text">R$ 149,90</span>
+                            <a href="https://wa.me/38999327010?text=Olá! Gostaria de saber mais sobre a Camisa Nacional Esportiva" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card card-hover relative">
+                    <div class="badge">Destaque</div>
+                    <div class="overflow-hidden">
+                        <div class="product-image bg-gradient-to-br from-green-100 to-teal-100 h-64 flex items-center justify-center">
+                            <i class="fas fa-tshirt text-6xl text-teal-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Camisa Importada Luxo</h3>
+                        <p class="text-gray-600 text-sm mb-4">Elegância e sofisticação</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold gradient-text">R$ 249,90</span>
+                            <a href="https://wa.me/38999327010?text=Olá! Gostaria de saber mais sobre a Camisa Importada Luxo" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card card-hover relative">
+                    <div class="badge">Novo</div>
+                    <div class="overflow-hidden">
+                        <div class="product-image bg-gradient-to-br from-yellow-100 to-orange-100 h-64 flex items-center justify-center">
+                            <i class="fas fa-tshirt text-6xl text-orange-400"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Camisa Casual Premium</h3>
+                        <p class="text-gray-600 text-sm mb-4">Estilo despojado e confortável</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold gradient-text">R$ 179,90</span>
+                            <a href="https://wa.me/38999327010?text=Olá! Gostaria de saber mais sobre a Camisa Casual Premium" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://wa.me/38999327010?text=Olá! Gostaria de ver mais produtos do catálogo" target="_blank" class="gradient-bg text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition transform hover:scale-105 inline-block">
+                    Ver Catálogo Completo
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-block mb-4">
+                        <span class="bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold">
+                            Sobre Nós
+                        </span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        MS Imports Store
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Somos especialistas em importação de camisas de alta qualidade, 
+                        trazendo as melhores opções nacionais e europeias para você.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Nossa missão é oferecer produtos autênticos, com excelente custo-benefício 
+                        e um atendimento que faz toda a diferença na sua experiência de compra.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Produtos 100% originais e autenticados</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Atendimento personalizado via WhatsApp</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Entrega rápida para todo o Brasil</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="gradient-bg rounded-3xl p-8 shadow-2xl">
+                        <div class="bg-white rounded-2xl p-8">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-gradient-to-br from-purple-100 to-pink-100 rounded-xl p-6 text-center">
+                                    <div class="text-4xl font-bold gradient-text mb-2">500+</div>
+                                    <div class="text-sm text-gray-600">Produtos</div>
+                                </div>
+                                <div class="bg-gradient-to-br from-blue-100 to-purple-100 rounded-xl p-6 text-center">
+                                    <div class="text-4xl font-bold gradient-text mb-2">1000+</div>
+                                    <div class="text-sm text-gray-600">Clientes</div>
+                                </div>
+                                <div class="bg-gradient-to-br from-green-100 to-teal-100 rounded-xl p-6 text-center">
+                                    <div class="text-4xl font-bold gradient-text mb-2">4.9</div>
+                                    <div class="text-sm text-gray-600">Avaliação</div>
+                                </div>
+                                <div class="bg-gradient-to-br from-yellow-100 to-orange-100 rounded-xl p-6 text-center">
+                                    <div class="text-4xl font-bold gradient-text mb-2">24/7</div>
+                                    <div class="text-sm text-gray-600">Suporte</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Pronto para Encontrar sua Camisa Ideal?
+            </h2>
+            <p class="text-xl text-purple-100 mb-8">
+                Entre em contato conosco agora e descubra as melhores opções 
+                de camisas nacionais e europeias do mercado.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/38999327010?text=Olá! Gostaria de conhecer mais produtos" target="_blank" class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition transform hover:scale-105">
+                    <i class="fab fa-whatsapp mr-2"></i>Falar no WhatsApp
+                </a>
+                <a href="https://www.instagram.com/ms.importsstore?igsh=dzIwYTU4YXh1c245" target="_blank" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-purple-600 transition transform hover:scale-105">
+                    <i class="fab fa-instagram mr-2"></i>Seguir no Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Entre em <span class="gradient-text">Contato</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Estamos prontos para atender você!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <a href="https://wa.me/38999327010" target="_blank" class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition text-center card-hover">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-whatsapp text-green-500 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">WhatsApp</h3>
+                    <p class="text-gray-600 mb-4">Fale conosco agora</p>
+                    <p class="text-purple-600 font-semibold">(38) 99932-7010</p>
+                </a>
+
+                <a href="https://www.instagram.com/ms.importsstore?igsh=dzIwYTU4YXh1c245" target="_blank" class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition text-center card-hover">
+                    <div class="w-16 h-16 instagram-gradient rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Instagram</h3>
+                    <p class="text-gray-600 mb-4">Siga-nos e veja novidades</p>
+                    <p class="text-purple-600 font-semibold">@ms.importsstore</p>
+                </a>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Horário</h3>
+                    <p class="text-gray-600 mb-4">Atendimento</p>
+                    <p class="text-purple-600 font-semibold">24 horas por dia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">MS</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">MS Imports Store</h3>
+                            <p class="text-xs text-gray-400">Catálogo Digital</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        As melhores opções de camisas nacionais e europeias.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#inicio" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#produtos" class="hover:text-white transition">Produtos</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre</a></li>
+                        <li><a href="#contato" class="hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contato</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li class="flex items-center">
+                            <i class="fab fa-whatsapp mr-2 text-green-400"></i>
+                            <a href="https://wa.me/38999327010" target="_blank" class="hover:text-white transition">(38) 99932-7010</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-instagram mr-2 text-pink-400"></i>
+                            <a href="https://www.instagram.com/ms.importsstore?igsh=dzIwYTU4YXh1c245" target="_blank" class="hover:text-white transition">@ms.importsstore</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Redes Sociais</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/38999327010" target="_blank" class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ms.importsstore?igsh=dzIwYTU4YXh1c245" target="_blank" class="w-10 h-10 instagram-gradient rounded-full flex items-center justify-center hover:opacity-90 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 MS Imports Store. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/38999327010?text=Olá! Gostaria de saber mais sobre os produtos" target="_blank" class="whatsapp-button">
+        <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition transform hover:scale-110">
+            <i class="fab fa-whatsapp text-white text-3xl"></i>
+        </div>
+    </a>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card, .card-hover').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+
